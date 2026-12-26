@@ -1,0 +1,36 @@
+# Game data and anything extracted from it: never in git
+*.iso
+*.ISO
+*.bin
+*.BIN
+*.cue
+*.xdelta
+work/
+captures/
+out/
+release/
+script/*.xlsx
+script/jp/
+script/batches/
+script/pics/
+# lists with the game's Japanese text (script/en/texts.json has the English by address)
+script/en/shared.json
+script/en/new.json
+script/en/fixed.json
+script/en/movies.txt
+script/en/new.txt
+# working notes and private tools
+CLAUDE.md
+CLAUDE_CODE_PROMPT.md
+REVIEW_LOG.md
+docs/progress.md
+docs/PLAN.md
+tools/re/*.py
+tools/deltapatcher_test.ps1
+tools/batches.py
+tools/mktext.py
+# programs, Python
+*.exe
+*.dll
+__pycache__/
+*.pyc

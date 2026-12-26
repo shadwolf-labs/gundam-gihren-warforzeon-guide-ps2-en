@@ -1,0 +1,231 @@
+# Movie 00 (event reel). "first Japanese words as large-v3 wrote them | English" or "=start-end | English". '#' before the English = on a black box.
+## MOV00
+地球連邦政府並びに | To the Earth Federation Government, and to all who live on Earth:
+私は | I am Gihren Zabi, Supreme Commander of the Principality of Zeon.
+宇宙世紀 | January 3, Universal Century 0079: the One Year War begins.
+地球から最も | Side 3, the space colony farthest from Earth, declared itself the Principality of Zeon
+地球連邦政府に独立 | and was about to wage a war of independence against the Earth Federation Government.
+地球連邦政府は | The Federation Government drove us out into space and has ruled space from the ground.
+だが | But this history of humiliation ends here and now!
+腐敗した | To crush the corrupt Federation Government and win true independence for the Spacenoids,
+我らジオン | we, the Principality of Zeon, declare war on the Earth Federation Government!
+ジオン公国の宣戦 | With the Principality of Zeon's declaration of war, history began to move.
+ジオンは空前 | Zeon carried out a plan without precedent:
+スペースコロニーを | to use a space colony as a colossal warhead and drop it on the Earth.
+コロニーは | The colony broke through the atmosphere and began its fall to Earth.
+この時 | At this moment, Zeon was certain of victory. However...
+総帥 | Supreme Commander, the falling colony has begun to break up!
+ギレン | Gihren, this you could not foresee.
+はい。 | No. But Father, we cannot let it end like this.
+貴公 | You mean to go on with this?
+ジャブローを叩く | Striking Jaburo is our only way to survive.
+プレイステーション | For PlayStation 2: Mobile Suit Gundam
+二連の | Gihren's Ambition: War for Zeon Independence.
+一年戦争の壮大 | In the grand story of the One Year War, you fight
+君はジオン軍 | as the commander of the Zeon forces or the Federation Forces.
+この凄惨 | Can you change this terrible history?
+この動き | Those movements... Their commander is Revil. A worthy opponent.
+攻撃を | Begin the attack!
+ジオンの新兵器 | Zeon's new weapon, the mobile suit, overpowered the stronger Federation Forces
+この時、 | and won a triumph that made up for the failure of Operation British.
+ルームの | After the Battle of Loum, Zeon began moving toward an armistice.
+相次ぐ | With victory after victory, and with Revil captured,
+連邦政府との | it judged that talks with the Federation Government would go in its favor.
+まさに | Just as the Antarctic Treaty was about to be signed,
+ジオンの捕虜 | Revil, who had been Zeon's prisoner, made a miraculous return.
+私は | I have seen Zeon's inner state closely with these very eyes.
+我々も | We are suffering, but so is Zeon. They have far too few soldiers left!
+宇宙世紀 | March 1, Universal Century 0079.
+南極に | On this day, over a month after the treaty talks in Antarctica had failed,
+ジオン公国は | the Principality of Zeon was about to begin its descent on Earth.
+地球降下部隊 | The first wave of the Earth drop force has taken Odessa.
+引き続き | Go on and begin the second descent operation.
+はい、予定 | Yes. If we secure the North American grain belt as planned,
+慣れぬ | even fighting on unfamiliar ground will become somewhat easier.
+うん | Good. I leave it to you.
+ガルマ | Garma, you heard him. Begin the operation at once.
+地球方面 | Fulfill your duty as commander of the Earth Attack Force.
+はい。お任せ | Yes. Leave it to me, Sister.
+こう焦る | Don't rush for glory. Think first of carrying out the operation.
+私とて | I, too, am a man of the Zabi family. There is no need to worry. Please wait for good news.
+宇宙世紀 | March 11, Universal Century 0079: Zeon's second descent operation began.
+司令官は | Its commander was Colonel Garma Zabi.
+諸君ら精鋭 | I am honored to lead elite soldiers like you in the capture of North America.
+さて | Now, I hardly need to explain to you how important this operation is.
+我々は北米 | We will take North America and secure a base for the capture of Jaburo,
+ジャブロー攻略 | the Federation's stronghold in South America.
+連邦の喉元 | Let us drive a wedge into the Federation's throat.
+諸君らの健闘 | I expect every one of you to fight well.
+プレイステーション | For PlayStation 2: Zeonic Front: Mobile Suit Gundam 0079.
+電気 | All units, report your status.
+ブルーチーム | Blue Team, all clear.
+レッドチーム | Red Team, all clear.
+よし、作戦 | Begin the operation.
+作戦はリアル | Operations are carried out as a real-time tactical simulation.
+敗退 | Will a miracle come to the retreating Zeon forces? Can history be changed?
+君はこの | Can you put an end to this war?
+戦術を | There is no victory without careful tactics!
+地球侵攻 | We have nearly achieved the first goal of the Earth invasion: securing resources.
+だが兄貴 | But Brother, it's not good to drag out the fighting.
+連邦の | We also have information on Federation mobile suit development.
+ことは慎重 | We should proceed with care.
+連邦のモビルスーツなど | Federation mobile suits? I'll defeat them for you.
+頼もしい | How reassuring. But you are the one who will carry Zeon's future.
+軽率 | Just don't do anything rash.
+あははは | Hahaha. You never change, Father. I, too, am a soldier of Zeon.
+親の | I don't want people to say I rose on my father's name. I will do my part.
+ジオンのモビルスーツに | The only means of countering Zeon's mobile suits: Operation V.
+初戦より | To the Federation Forces, beaten again and again since the war began,
+それは新兵器 | it meant more than its original purpose of developing a new weapon.
+V作戦によって | The mobile suit completed through Operation V was astonishing,
+ジオンのザク | far surpassing Zeon's Zaku.
+宇宙世紀 | September 18, Universal Century 0079.
+地球連邦軍の総司令 | White Base, a new battleship from Jaburo, headquarters of the Federation Forces,
+その最終 | entered port at Side 7, the site of its final tests.
+=484.6-487.9 | However, it was discovered by the unit
+=487.95-491.2 | #@c,244,0|September 18: attack on Side 7\n#@c,404,0|of Lieutenant Commander Char Aznable, the Red Comet.
+シャアは偵察 | To scout the colony, Char sent three Zaku mobile suits inside.
+こいつ | This thing moves!
+巨大な | Giant mobile suits run across the land and soar through the sky.
+プレイステーション | For PlayStation 2: Mobile Suit Gundam.
+情報収集 | The Zakus sent to gather information got into combat inside Side 7.
+連邦のモビルスーツは | The Federation's mobile suits appear to have incredible capabilities.
+ガンダムを搭載 | The new battleship White Base left Side 7 with the Gundam aboard.
+大気圏 | White Base and the Gundam made it through the atmosphere.
+しかし、喜び | But they do not know that their joy will not last long.
+ガルマ | Garma, you have heard of the enemy's Operation V? I have found out what it really is.
+なんだと | What?
+そのおかげ | It cost me quite a few Zakus, though.
+ひどい | That's terrible. Is it that powerful?
+そちらに | I have lured it your way. Take the credit for yourself.
+よし、その | All right, I'll accept your kindness.
+ガウ攻撃 | We'll meet them with the Gaw attack carrier. Emergency sortie!
+=594.4-597.5 | October 4: battle in the streets of Seattle.
+アムロ、行き | Amuro, launching!
+ガルマン | Garma, if you can hear me, curse the misfortune of your birth.
+君の父上 | Your father is the one to blame.
+シャア、計った | Char! You set me up, Char!
+ガ、ガウ | R-Ram the Gaw into the Trojan Horse!
+ジオン公国に | Glory to the Principality of Zeon!
+=662.9-667.5 | It is said that when Sovereign Degwin heard the news,\nhe dropped his cane without a word.
+=667.5-670.6 | #@c,244,0|October 4: Garma falls\n#@c,380,0|It is said that when Sovereign Degwin heard the news,\n#@c,404,0|he dropped his cane without a word.
+=670.6-672.2 | #@c,244,0|October 4: Garma falls
+=672.85-674.9 | We have lost a hero. But does this mean defeat?
+=674.9-677 | #@c,244,0|October 6: state funeral of Garma Zabi\n#@c,404,0|We have lost a hero. But does this mean defeat?
+=677-679.9 | We have lost a hero. But does this mean defeat?
+私の弟 | My brother Garma Zabi, whom you loved so well, is dead. Why?
+坊や | Because he was just a boy.
+国民よ | People, turn your sorrow into anger and rise! Rise, my people!
+我らジオン | Never forget that we, the people of Zeon, are the chosen people!
+=705-710.6 | We, the superior people, are the ones who can save humanity!
+=710.8-713.4 | Sieg Zeon!
+これが敵 | This is... the enemy?
+何を言う | What are you saying? You, the man scheming for a Zabi dictatorship, say that?
+面白い | What is this interesting thing?
+はっ | Sir! We have picked up a battleship that is not in our recognition charts.
+ハモン | Hamon, I'm off.
+アクオス | Acous, Cozun, are you ready?
+=745.35-747.5 | October 6: Ramba Ral's team sets out.
+あ、あなたは | Y-You're...
+まさかな | I never imagined... Times have changed, if a boy like you is a pilot.
+だが勝てたのは | But don't forget: you won only thanks to that mobile suit's performance!
+あ、負け惜しみ | S-Sour grapes!
+リュウ | Ryu!
+ガンバラル | Ramba Ral, fall back!
+見ておくがいい | Watch well! This is what it means to lose a battle!
+ラル | Ral...
+=799.4-803.0 | We believed that the new battleship, the Trojan Horse,
+=803.05-808.6 | and the three types of mobile suits aboard it were what Operation V really was.
+=813.9-817.2 | However, our investigation showed that these weapons are only prototypes
+=817.25-822.0 | built to gather combat data.
+=823.1-829.0 | In other words, the true purpose of Operation V is to collect combat data with these prototypes,
+=829.05-837.2 | establish how to use them, and feed that data back into mass-producing mobile suits.
+=840.2-841.9 | November 7: the Odessa Operation,
+=842.4-846.0 | a great Federation counteroffensive to cut the lifeline of resource-poor Zeon
+=846.05-856.2 | and at once transform the military balance between Zeon and the Federation in Europe.
+敵部隊接近 | Enemy unit approaching. Battle stations!
+敵トレーナー | Please keep the enemy away from the trailer.
+=890.3-893.3 | Target spotted! Stay sharp!
+=898.2-900.4 | I'll keep watch here!
+=903.2-906.3 | I'll show you what I can do!
+戦いの主導権 | The initiative in the war was passing from Zeon to the Federation.
+この苦しい戦局 | To overturn this difficult situation at one stroke, Zeon's ground forces took one last gamble.
+かなりの | That is quite a large force.
+とは言っても | Even so, it is far too small to attack the whole of Jaburo.
+狙いは | They are only after Dock A, where the spaceships are.
+ホワイトベース、つけ | White Base was followed here, wasn't it?
+=961.1-962.15 | Hey.
+=962.2-963.9 | #@32,400,290|From the Sega Saturn game "Mobile Suit Gundam"
+=963.95-967.4 | The tables had turned. The Federation's counteroffensive in space began.
+=967.45-972.0 | It opened with the capture of the space fortress Solomon.
+もはや | A clash with the forces led by Dozle could no longer be avoided.
+ガンダムちゃん | Gundam, my friend, take good care of me, okay?
+=984.9-987.3 | Below us!? Anti-air fire!
+=1001.9-1002.9 | Not yet!
+ファーストガンダム | The thrill of the first Gundam comes vividly back to life!
+機動戦士ガンダム 連邦 | Mobile Suit Gundam: Federation vs. Zeon DX.
+アムロ、うまく | Amuro, do it right!
+さすが | Impressive!
+=1040.0-1041.2 | Go down!
+=1049.2-1053.7 | I will not be beaten by one single mobile suit!
+=1053.85-1056.0 | I will not be beaten!
+=1070.4-1072.6 | What is this feeling?
+=1075.8-1079.2 | You mean that glow is what Lalah sensed?
+=1079.4-1081.4 | Incredible...
+=1087.9-1089.5 | Operation start
+=1132.8-1134.8 | Captain, you mustn't!
+=1135.2-1136.5 | What!?
+=1142.1-1143.9 | Artesia!?
+=1144.0-1146.0 | Char! Prepare yourself!
+=1147.0-1148.4 | Lalah!
+=1150.6-1152.0 | Lalah!
+=1153.9-1157.1 | The space fortress A Baoa Qu, Zeon's last line of defense.
+ジオンの最終防衛 | If it could be taken, the Zeon homeland would lie exposed and defenseless.
+第2大隊 | The 2nd and 4th Battalions will advance from Point N.
+我々は | We will take the Luzal as our flagship, gather the remaining ships, and advance from Point S.
+時間合わせ | Synchronize your watches. 3, 2, 1, 0. The operation has begun!
+よし!総員 | All right! All hands, general quarters!
+=1209.0-1215.9 | Amuro and Char. Between those two Newtypes, nothing was ever settled.
+みんなは | Where is everyone...?
+まだ、僕 | I still have a place I can return to.
+こんなに嬉しい | Nothing could make me happier!
+=1244.0-1252.0 | After this battle, an armistice was signed between the Earth Federation Government and the Republic of Zeon.
+=1252.05-1254.2 | January 1, U.C. 0080: the armistice is signed.
+=1257.3-1263.6 | #@c,27,400|Gundam games for PlayStation 2, on sale now\n#@c,76,360|Mobile Suit Gundam: Lost War Chronicles\n#@c,148,500|Gihren's Ambition: War for Zeon Independence\n#@c,217,400|Mobile Suit Gundam: Federation vs. Zeon DX\n#@c,306,480|Zeonic Front: Mobile Suit Gundam 0079\n#@c,378,260|Mobile Suit Gundam
+
+## MOV13
+人類は | Only when humanity is governed and guided by us,
+ジオン国民に | the superior people of Zeon, can it look to the future!
+地球連邦の無能 | The Federation's incompetents must be taught a lesson!
+全人類の | For the future of all humanity, we, the people of the Principality of Zeon, must rise up!
+## MOV26
+現在 | Zeon's colony drop has brought the Earth the worst abnormal weather it has ever known,
+戦火の | and the flames of war go on polluting its environment.
+地球にすくう | To drive out the filthy Spacenoids infesting the Earth
+無能な | and purge the incompetent Federation Government, we have risen up!
+地球は我々 | The Earth must be governed by our hands!
+ティターンズ | The Titans declare war on the Earth Federation and the Principality of Zeon!
+## MOV27
+我が愛する | My beloved people of the Principality of Zeon.
+我々は今 | We now face a grave crisis.
+我が国が | As you all know, our country is at war with the Federation.
+だが、私は | But the threat I speak of is not the Federation.
+脅威はむしろ | The threat is right here within our own country.
+それは、戦争 | I mean a dictator who uses the war as a tool to win power for himself,
+敬愛すべき | and who has slighted our beloved Sovereign Degwin: Gihren Zabi.
+この男の | He speaks of a war for justice. Whom is that war really for?
+誰のための正義 | Whose justice is it?
+国民諸君、今 | People of Zeon, I ask you to think about it carefully once more.
+そして我々に | And I ask you to lend us your strength.
+我が政党ジオン | We, Legitimate Zeon, declare war on the usurper, Gihren Zabi!
+## MOV28
+宇宙に住む | I want everyone who lives in space to hear me.
+=9.7-13.4 | I am Casval Deikun, son of Zeon Deikun,
+=13.5-16.6 | founder of the Republic of Zeon,
+=16.65-20.0 | who was murdered by Degwin Zabi with his dream unfulfilled.
+レギン・ザビの敷いた | Under Degwin Zabi's dictatorship, Zeon became the property of the Zabi family.
+この大戦 | This great war, too, arose from their greed.
+私は亡き | To carry on my late father's will and put an end to this war, I have risen up here and now.
+我ら新しき | We are the new Zeon: Neo Zeon!
+=39.75-42.9 | To win true independence for the Spacenoids,
+=42.95-47.7 | we declare war on the Zabi dictatorship and on the Earth Federation Government!
